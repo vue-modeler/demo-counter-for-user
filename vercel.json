@@ -1,0 +1,6 @@
+{
+  "buildCommand": "nuxt build",
+  "installCommand": "pnpm install",
+  "framework": "nuxtjs",
+  "devCommand": "nuxt dev"
+}
