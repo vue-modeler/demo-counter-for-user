@@ -57,5 +57,4 @@ The project is configured for **Vercel** (`nitro.preset: 'vercel'` in `nuxt.conf
 ## Documentation
 
 - [Nuxt](https://nuxt.com/docs)
-- [Nuxt UI](https://ui.nuxt.com/)
 - [Vue Modeler DC](https://github.com/vue-modeler/dc)

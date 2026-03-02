@@ -19,11 +19,6 @@ export default defineNuxtConfig({
     }
   },
   modules: [
-    '@nuxt/content',
-    '@nuxt/eslint',
-    '@nuxt/image',
-    '@nuxt/scripts',
-    '@nuxt/test-utils',
-    '@nuxt/ui'
+    '@nuxt/eslint'
   ]
 })
