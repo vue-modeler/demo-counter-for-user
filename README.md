@@ -1,13 +1,12 @@
-# Nuxt Todo List
+# Demo of using [vue-modeler](https://vue-modeler.github.io/)
 
-A **Nuxt 4** and **Vue 3** app with a user panel and counter. It uses [Vue Modeler DC](https://github.com/vue-modeler/dc) for domain logic and state, and [Nuxt UI](https://ui.nuxt.com/) for the UI. Set up for deployment on Vercel.
+This project demonstrates the core features of [Vue Modeler](https://vue-modeler.github.io/): how easy and fast it is to write code for data and state.
 
-## What's inside
+- 🔗 **Related models** — declaring dependencies between domain models (User, Counter)
+- 🔄 **Sharing between components** — a single source of truth via `provider()` and composition
+- ⏳ **Mutation state** — tracking execution state of async actions
+- ⚠️ **Errors** — displaying and handling errors when invoking actions
 
-- **User panel** — sign in by name (guest auth) and sign out
-- **Counter** — shown after sign-in: increment, decrement, and reset
-- **Nuxt Content**, **Nuxt Image**, **Nuxt Scripts** — content, images, and scripts
-- **TypeScript** — full typing across the project
 
 ## Requirements
 
@@ -19,8 +18,8 @@ A **Nuxt 4** and **Vue 3** app with a user panel and counter. It uses [Vue Model
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/abratko/nuxt-todo-list.git
-cd nuxt-todo-list
+git clone https://github.com/vue-modeler/demo-counter-for-user
+cd demo-counter-for-user
 ```
 
 ### 2. Install dependencies
