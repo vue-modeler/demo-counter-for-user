@@ -44,14 +44,11 @@ const buttonsDisabled = computed(() =>
   counter.hasPendingActions || user.logout.isPending,
 )
 
-const error = computed(() => {
-  const err =
-    counter.init.error?.cause
-    || counter.increment.error?.cause
-    || counter.decrement.error?.cause
-    || counter.reset.error?.cause
-  return err instanceof Error ? err.message : err
-})
+const error = computed(() => counter.init.error?.cause
+  || counter.increment.error?.cause
+  || counter.decrement.error?.cause
+  || counter.reset.error?.cause
+)
 </script>
 
 <style scoped>

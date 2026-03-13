@@ -42,6 +42,10 @@ export class Counter extends ProtoModel {
   }
 
   @action async init(): Promise<void> {
+    if (this.user.isGuest) {
+      return
+    }
+
     this._count = await this.apiService.init()
   }
 

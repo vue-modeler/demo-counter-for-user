@@ -1,7 +1,7 @@
 <template>
   <div class="user-panel">
     <template v-if="user.isGuest">
-      <form class="user-panel__form" @submit.prevent="onSubmit">
+      <div class="user-panel__form">
         <label for="user-name">Name</label>
         <input
           id="user-name"
@@ -10,14 +10,20 @@
           placeholder="Enter name"
           :disabled="user.login.isPending"
         >
-        <button type="submit" :disabled="!name.trim() || user.login.isPending">
+    
+        <button 
+          :disabled="!name.trim() || user.login.isPending"
+          @click="onLogin"
+        >
           {{ user.login.isPending ? 'Logging in…' : 'Log in' }}
         </button>
+    
         <p v-if="user.login.error" class="user-panel__error">
           {{ user.login.error.message }}
         </p>
-      </form>
+      </div>
     </template>
+
     <div v-else class="user-panel__bar">
       <span>Hello, {{ user.name }}</span>
       <button
@@ -37,10 +43,10 @@ import { useUser } from '../dc'
 const user = useUser()
 const name = ref('')
 
-async function onSubmit() {
+async function onLogin() {
   const value = name.value.trim()
   if (!value) return
-  await user.login.exec(value)
+  user.login.exec(value)
 }
 </script>
 
