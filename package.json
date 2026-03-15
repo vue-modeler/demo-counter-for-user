@@ -2,6 +2,7 @@
   "name": "nuxt-app",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@10.32.1",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
@@ -15,12 +16,14 @@
     "@nuxt/eslint": "1.6.0",
     "@vue-modeler/dc": "^3.0.1",
     "@vue-modeler/model": "2.2.5",
-    "eslint": "^9.31.0",
-    "nuxt": "^4.0.0",
+    "eslint": "^9.39.1",
+    "nuxt": "4.4.2",
     "vue": "^3.5.17",
     "vue-router": "^4.5.1"
   },
   "devDependencies": {
+    "@babel/plugin-proposal-decorators": "^7.29.0",
+    "@rollup/plugin-babel": "^7.0.0",
     "typescript": "^5.8.3",
     "vitest": "^4.1.0",
     "vue-tsc": "^3.0.5"

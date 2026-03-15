@@ -18,6 +18,14 @@ export default defineNuxtConfig({
       }
     }
   },
+  vite: {
+    optimizeDeps: {
+      include: [
+        '@vue-modeler/dc',
+        '@vue-modeler/model',
+      ]
+    }
+  },
   modules: [
     '@nuxt/eslint'
   ]
