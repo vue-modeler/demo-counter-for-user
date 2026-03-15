@@ -1,5 +1,8 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import { defineNuxtConfig } from 'nuxt/config'
+
 export default defineNuxtConfig({
+  srcDir: 'app',
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
 
@@ -19,6 +22,27 @@ export default defineNuxtConfig({
     }
   },
   modules: [
-    '@nuxt/eslint'
-  ]
+    '@nuxt/eslint',
+    '@nuxt/content',
+    '@nuxtjs/i18n',
+  ],
+  content: {
+    watch: true,
+  },
+  i18n: {
+    locales: [
+      { code: 'ru', iso: 'ru-RU', name: 'Русский' },
+      { code: 'en', iso: 'en-US', name: 'English' },
+    ],
+    defaultLocale: 'ru',
+    strategy: 'prefix_except_default',
+    messages: {
+      ru: {
+        nav: { home: 'Главная', docs: 'Статья' },
+      },
+      en: {
+        nav: { home: 'Home', docs: 'Article' },
+      },
+    },
+  },
 })
