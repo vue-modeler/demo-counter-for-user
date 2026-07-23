@@ -1,4 +1,4 @@
-import { provider } from '@vue-modeler/dc'
+import { provider } from '@vue-modeler/di'
 import { Counter } from './counter/counter'
 import { apiService as counterApiService } from './counter/api-service'
 import { User } from './user/user'

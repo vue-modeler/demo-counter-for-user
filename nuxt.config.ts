@@ -21,7 +21,7 @@ export default defineNuxtConfig({
   vite: {
     optimizeDeps: {
       include: [
-        '@vue-modeler/dc',
+        '@vue-modeler/di',
         '@vue-modeler/model',
       ]
     }
